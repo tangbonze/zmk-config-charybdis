@@ -2,7 +2,7 @@
 
 [English](README.en.md) · [固件构建](https://github.com/tangbonze/zmk-config-charybdis/actions?query=branch%3Azmk-vial)
 
-此分支使用上游 ZMK、[zmk-vial](https://github.com/tangbonze/zmk-vial) 和 [PMW3610 驱动](https://github.com/badjeff/zmk-pmw3610-driver)。保留 56 键、右手主控、PMW3610 接线和现有键位。
+此分支与 [Keyball61 的 zmk-vial 分支](https://github.com/tangbonze/zmk-config-Keyball61/tree/zmk-vial) 同样使用上游 ZMK `v0.3`、[zmk-vial](https://github.com/tangbonze/zmk-vial) 和 [PMW3610 驱动](https://github.com/tangbonze/zmk-pmw3610-driver)。保留 56 键、右手主控、PMW3610 接线和现有键位。左右两半的深度休眠超时均为 15 分钟。
 
 ## 刷机和连接
 

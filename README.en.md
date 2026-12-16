@@ -2,7 +2,7 @@
 
 [简体中文](README.md) · [Firmware builds](https://github.com/tangbonze/zmk-config-charybdis/actions?query=branch%3Azmk-vial)
 
-This branch uses upstream ZMK, [zmk-vial](https://github.com/tangbonze/zmk-vial), and the [PMW3610 driver](https://github.com/badjeff/zmk-pmw3610-driver). It uses the existing 56-key layout, right-hand central, keymap, and PMW3610 wiring.
+This branch follows the [Keyball61 zmk-vial branch](https://github.com/tangbonze/zmk-config-Keyball61/tree/zmk-vial) and uses upstream ZMK `v0.3`, [zmk-vial](https://github.com/tangbonze/zmk-vial), and the [PMW3610 driver](https://github.com/tangbonze/zmk-pmw3610-driver). It uses the existing 56-key layout, right-hand central, keymap, and PMW3610 wiring. Both halves enter deep sleep after 15 minutes of inactivity.
 
 ## Flash and connect
 
