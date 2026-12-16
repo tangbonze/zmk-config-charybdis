@@ -58,7 +58,8 @@ def generate(module):
     }
     board = {"layouts": {"LAYOUT": {"layout": [{"matrix": p} for p in positions]}}}
     with TemporaryDirectory() as temp:
-        inputs = Path(temp)
+        inputs = Path(temp) / "charybdis"
+        inputs.mkdir()
         (inputs / "vial.json").write_text(json.dumps(vial))
         (inputs / "keyboard.json").write_text(json.dumps(board))
         subprocess.run([
